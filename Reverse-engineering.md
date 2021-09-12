@@ -1,7 +1,7 @@
 Here are a bunch of tools you can use to reverse-engineer the game:
- - Dolphin debugger
+ - [Dolphin](https://dolphin-emu.org/download/list/master/1/) debugger
    * It can be enabled under `Dolphin Settings > Interface > Show Debugging UI`
- - Ghidra
+ - [Ghidra](https://github.com/NationalSecurityAgency/ghidra)
    * [Gekko/Broadway language support](https://github.com/aldelaro5/ghidra-gekko-broadway-lang)
    * [DOL loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader)
      - It can [retrieve some register values](https://github.com/Cuyler36/Ghidra-GameCube-Loader/pull/41)
