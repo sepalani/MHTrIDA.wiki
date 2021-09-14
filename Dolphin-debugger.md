@@ -24,7 +24,7 @@ SafeTextureCacheColorSamples = 0
 
 ## Overview
 Here is a very simplistic overview of what you can do with Dolphin debugger.
-Debuggers view can be enable under `Dolphin menu > View`.
+Debugger views can be enable under `Dolphin menu > View`.
 
 ### Code widget
 This widget allows you to see the code being executed like most debuggers.
@@ -63,5 +63,5 @@ level. I described what I usually use in another [wiki page](https://github.com/
 
 ### Breakpoint/Watch widgets
 These widgets allow you to create watches to inspect address values. Breakpoints
-comes can be used to break when an instruction is executed or when a memory address
+can be used to break when an instruction is executed or when a memory address
 is read from or written to. On top of that, you can also log when a breakpoint is hit.
