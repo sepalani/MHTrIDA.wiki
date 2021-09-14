@@ -45,7 +45,7 @@ Dolphin can produce helpful logs from the game including when the game logs debu
    * `OSREPORT`/`OSREPORT_HLE`, for debug messages
 
 ### Breakpoint logs
-When creating a breakpoint from the Breakpoints widget with `Write to Log` enabled, it generates a log in the `Memory Interface & Memory Map (MI)` log type.
+When creating a breakpoint from the Breakpoints widget with `Write to Log` enabled, it generates a log for the `Memory Interface & Memory Map (MI)` log type.
 
 ### OSReport/HLE logs
 Debug messages can be sent by the game via the `OSReport` function if logging wasn't disabled by the game developers. If these debug messages are still there but sent to a function that's stripped (i.e. to remove `OSReport` call), Dolphin can still log them using `HLE`. If specific symbols are detected: `printf`, `___blank`, `OSReport`, and [others](https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/HLE/HLE.cpp), Dolphin uses some heuristic to retrieve the debug message when possible. The side-effect of this method is that it might log the same debug messages multiple times.
@@ -57,4 +57,4 @@ The game uses SHIFT-JS and UTF-8 encoded strings. Debug messages might be printe
 
 Samples of these strings can be found in these pages:
  - [DEBUG.MD](https://github.com/sepalani/MHTrIDA/blob/master/server/doc/DEBUG.md), some were auto-detected and aren't 100% accurate
- - [PAT.MD](https://github.com/sepalani/MHTrIDA/blob/master/server/doc/PAT.MD), there are from the games' packet table (some are regional-exclusive variants).
+ - [PAT.MD](https://github.com/sepalani/MHTrIDA/blob/master/server/doc/PAT.MD), they are from the games' packet table (some are regional-exclusive variants).
